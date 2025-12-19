@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens (HSL) compatible with: hsl(var(--token) / <alpha-value>) */
+/* Medical-style palette: Tea Green, Muted Teal, Air Force Blue, Dark Slate Grey, Charcoal Blue, Ash Grey */
+@layer base {
+  :root {
+    /* Base - Ash Grey (very light neutral) */
+    --background: 90 15% 88%;
+    --foreground: 186 26% 31%; /* Dark Slate Grey for text */
+
+    /* Extra light background for large sections */
+    --background-light: 90 15% 92%;
+
+    /* Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 186 26% 31%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 186 26% 31%;
+
+    /* Primary - Charcoal Blue */
+    --primary: 205 24% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Muted Teal */
+    --secondary: 150 30% 63%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Info - Air Force Blue */
+    --info: 189 24% 44%;
+    --info-foreground: 0 0% 100%;
+
+    /* Soft info background (light teal) */
+    --info-soft: 150 30% 85%;
+    --info-soft-foreground: 189 24% 30%;
+
+    /* Success - Tea Green (darker for contrast) */
+    --success: 122 25% 55%;
+    --success-foreground: 0 0% 100%;
+
+    /* Success light (for backgrounds) */
+    --success-light: 122 35% 84%;
+
+    /* Muted - Soft grey-green */
+    --muted: 90 15% 75%;
+    --muted-foreground: 186 26% 31%;
+
+    /* Accent - Muted Teal (lighter) */
+    --accent: 150 30% 70%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Danger */
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & focus - Dark Slate Grey */
+    --border: 186 20% 40%;
+    --input: 186 20% 40%;
+    --ring: 189 24% 44%; /* Air Force Blue for focus */
+
+    /* Radius */
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Base */
+    --background: 205 24% 12%;
+    --foreground: 90 15% 88%;
+
+    /* Extra light background */
+    --background-light: 205 24% 16%;
+
+    /* Surfaces */
+    --card: 205 24% 16%;
+    --card-foreground: 90 15% 88%;
+    --popover: 205 24% 16%;
+    --popover-foreground: 90 15% 88%;
+
+    /* Primary - Lighter Charcoal Blue */
+    --primary: 205 24% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Muted Teal */
+    --secondary: 150 30% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Info - Air Force Blue */
+    --info: 189 24% 55%;
+    --info-foreground: 0 0% 100%;
+
+    /* Soft info background */
+    --info-soft: 189 24% 20%;
+    --info-soft-foreground: 90 15% 88%;
+
+    /* Success */
+    --success: 122 25% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Success light */
+    --success-light: 122 25% 25%;
+
+    /* Muted */
+    --muted: 205 20% 30%;
+    --muted-foreground: 90 15% 75%;
+
+    /* Accent */
+    --accent: 150 30% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Danger */
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & focus */
+    --border: 205 20% 35%;
+    --input: 205 20% 35%;
+    --ring: 189 24% 55%;
+  }
+}
+
+/* Base styles */
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html, body {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+}
